@@ -7,8 +7,7 @@
     "version": "12.0.1.0.2",
     "category": "Warehouse",
     "license": "AGPL-3",
-    "author": "Eficent, "
-              "Odoo Community Association (OCA)",
+    "author": "Eficent, " "Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/stock-logistics-warehouse",
     "depends": ["stock_account", "stock"],
     "data": [
