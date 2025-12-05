@@ -31,6 +31,7 @@ class StockMove(models.Model):
             )
         return valued_quantity
 
+    # NOTE: check _account_entry_move
     def _prepare_move_price_history(self, history, diff):
         valued_quantity = self._get_valued_quantity()
         account_id = self.company_id.standard_cost_change_account_id.id
