@@ -8,14 +8,13 @@ from odoo import api, models
 class StockMoveLine(models.Model):
     _inherit = "stock.move.line"
 
-    @api.multi
     def write(self, vals):
         forced_inventory_date = self.env.context.get("forced_inventory_date", False)
         if "date" in vals and forced_inventory_date:
             vals["date"] = forced_inventory_date
         return super().write(vals)
 
-    @api.model
+    @api.model_create_multi
     def create(self, vals):
         forced_inventory_date = self.env.context.get("forced_inventory_date", False)
         if "date" in vals and forced_inventory_date:
